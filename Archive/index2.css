@@ -1,0 +1,56 @@
+body{
+    background-color: lavender;
+    font-family: Arial, sans-serif;
+}
+
+.linkovi{
+    text-align: center;
+    margin: 20px;
+}
+
+a{
+    color: lightcoral;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 20px;
+}
+
+a:hover{
+    color: black;
+}
+
+h1{
+    text-align: center;
+    background-color: lightpink;
+    padding: 15px;
+    text-shadow: white -2px -1px;
+}
+
+h2{
+    text-align: center;
+    background-color: lightpink;
+    padding: 10px;
+    text-shadow: white -2px -1px;
+}
+
+#tekst,
+#memorijalniCentar{
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+    text-align: center;
+}
+
+p{
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.slika{
+    text-align: center;
+}
+
+img{
+    border-radius: 15px;
+}

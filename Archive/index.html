@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Toše Proeski</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+
+    <div class="linkovi">
+
+        <a href="index.html">Biografija</a>
+
+        <a href="index2.html">Tragičan kraj</a>
+
+    </div>
+
+    <div id="naslov">
+
+        <h1>Toše Proeski</h1>
+
+    </div>
+
+    <div id="biografija">
+
+        <h2>Tko je bio Toše Proeski?</h2>
+
+        <div class="tekst1">
+
+            <p>
+                <strong>Toše Proeski</strong> bio je makedonski pjevač,
+                rođen <em>25. siječnja 1981. u Prilepu</em>,
+                a poginuo <em>16. listopada 2007. u prometnoj nesreći u Hrvatskoj.</em>
+
+                <br><br>
+
+                Bio je poznat po svom iznimnom glasu,
+                skromnosti i humanitarnom radu.
+
+                <br><br>
+
+                Nazivali su ga “makedonskim slavujem”.
+            </p>
+
+            <img src="https://www.biografija.org/wp-content/uploads/2016/07/tose-proeski-1.jpg"
+                 width="320"
+                 height="240">
+
+        </div>
+
+    </div>
+
+    <div id="karijera">
+
+        <h2>Početak glazbene karijere</h2>
+
+        <div class="tekst2">
+
+            <p>
+                Toše Proeski je svoju glazbenu karijeru počeo vrlo mlad.
+
+                <br><br>
+
+                Širu pažnju javnosti stekao je 1997. godine
+                nastupom na festivalu Makfest.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div id="albumi">
+
+        <h2>Albumi</h2>
+
+        <div class="tekst3">
+
+            <ul>
+
+                <li>Sinot Božji (1999.)</li>
+
+                <li>Dan za nas (2004.)</li>
+
+                <li>Pratim te (2005.)</li>
+
+                <li>Igra bez granica (2007.)</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <div id="pjesme">
+
+        <h2>Popularne pjesme</h2>
+
+        <div class="tekst4">
+
+            <ol>
+
+                <li>Čija si</li>
+
+                <li>Pratim te</li>
+
+                <li>Igra bez granica</li>
+
+                <li>Jedina</li>
+
+                <li>Srce nije kamen</li>
+
+                <li>Ledena</li>
+
+            </ol>
+
+        </div>
+
+    </div>
+
+    <div id="nagrade">
+
+        <h2>Nagrade</h2>
+
+        <div class="tablica">
+
+            <table>
+
+                <tr>
+
+                    <th>Nagrada</th>
+
+                    <th>Godina</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Grand Prix na Slavjanski Bazar</td>
+
+                    <td>2000.</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>MakFest</td>
+
+                    <td>1998., 1999., 2000. i 2002.</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Beovizija</td>
+
+                    <td>2003.</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <div id="koncert">
+
+        <h2>Koncert</h2>
+
+        <div class="video">
+
+            <a href="https://youtu.be/V4pe2H67pzY?si=rFqo6EP0-Ilcq6Mj">
+
+                Link za video koncert
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div id="fanPrijava">
+
+        <h2>Fan prijava</h2>
+
+        <form id="fanForma">
+
+            <div>
+
+                <label for="ime">Ime:</label>
+
+                <input type="text" id="ime">
+
+            </div>
+
+            <br>
+
+            <div>
+
+                <label for="pjesma">Omiljena pjesma:</label>
+
+                <select id="pjesma">
+
+                    <option>Čija si</option>
+
+                    <option>Pratim te</option>
+
+                    <option>Jedina</option>
+
+                    <option>Igra bez granica</option>
+
+                    <option>Ledena</option>
+
+                </select>
+
+            </div>
+
+            <br>
+
+            <button type="submit">Pošalji</button>
+
+        </form>
+
+        <br>
+
+        <div id="fanovi"></div>
+
+        <button onclick="klik()">Klikni me</button>
+
+        <p>
+            Gumb je kliknut
+            <span id="count">0</span>
+            puta.
+        </p>
+
+    </div>
+
+</body>
+
+</html>

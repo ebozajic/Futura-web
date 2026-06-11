@@ -1,0 +1,97 @@
+body{
+    background-color: lavender;
+    font-family: Arial, sans-serif;
+}
+
+.linkovi{
+    text-align: center;
+    margin: 20px;
+}
+
+a{
+    color: lightcoral;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 20px;
+}
+
+a:hover{
+    color: black;
+}
+
+h1{
+    text-align: center;
+    background-color: lightpink;
+    padding: 15px;
+    text-shadow: white -2px -1px;
+}
+
+h2{
+    text-align: center;
+    background-color: lightpink;
+    padding: 10px;
+    text-shadow: white -2px -1px;
+}
+
+p{
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#biografija,
+#karijera,
+#albumi,
+#pjesme,
+#nagrade,
+#koncert,
+#fanPrijava{
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+    text-align: center;
+}
+
+img{
+    border-radius: 15px;
+}
+
+ul,
+ol{
+    display: inline-block;
+    text-align: left;
+}
+
+table{
+    width: 70%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+th{
+    background-color: plum;
+}
+
+button{
+    background-color: lightcoral;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: palevioletred;
+}
+
+#fanovi p{
+    background-color: lavenderblush;
+}
